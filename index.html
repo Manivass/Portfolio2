@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manivass</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f9fafb;
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: #ffffff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 16px 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .navbar h1 {
+            font-size: 28px;
+            color: #4635a5;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            gap: 40px;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: #1a202b;
+            font-weight: 500;
+        }
+
+        .navbar a:hover {
+            color: #5b21a8;
+        }
+
+        #home {
+            padding-top: 60px;
+            background: linear-gradient(to right, #c5c5df, #554be7);
+            color: rgb(236, 229, 229);
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            min-height: 40vh;
+            text-align: center;
+        }
+
+        #home h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        #home p {
+            font-size: 18px;
+        }
+
+        .section {
+            margin-left: auto;
+            margin-right: auto;
+            padding-top: 64px;   /* py-16 */
+            padding-bottom: 64px;
+            padding-left: 24px;
+            padding-right: 24px;
+            text-align: center;
+            background: white;
+        }
+
+        .section h2 {
+            font-size: 28px;
+            color: #5364bc;
+            margin-bottom: 48px;
+        }
+
+        .section p {
+            font-size: 18px;
+            color: #374151;
+            line-height: 1.8;
+        }
+
+        #projects {
+            background: #f3f4f6;
+            padding-top: 64px;
+            padding-bottom: 64px;
+        }
+
+        .project-grid {
+            display: flex;
+            gap: 24px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .project-card {
+            background: white;
+            padding: 24px;
+            border-radius: 24px;
+            flex: 1;
+            min-width: 260px;
+            transition: 0.4s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+            background: #f6f6f7;
+        }
+
+        .project-card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .project-card p {
+            color: #c0c0df;
+            margin-bottom: 12px;
+        }
+
+        .project-card a {
+            text-decoration: none;
+            color: #4f46e5;
+            font-weight: 600;
+            }
+
+        .about-text {
+            max-width: 768px;   /* Tailwind max-w-3xl */
+            margin: auto;
+            line-height: 1.75;  /* leading-relaxed */
+        }
+
+        .skills span {
+            display: inline-block;
+            background: #ede9fe;
+            color: #262824;
+            padding: 10px 20px;
+            border-radius: 999px;
+            margin: 10px;
+            font-weight: 600;
+        }
+
+        #contact {
+            background: linear-gradient(to right,#c5c5df, #554be7);
+            color: rgb(255, 255, 255);
+        }
+
+        .social-links a {
+            font-size: 22px;
+            color: rgb(242, 241, 255);
+            margin: 0 15px;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            transform: scale(1.2);
+            color: #f7f7f9;
+        }
+
+        footer {
+            background: #111827;
+            color: #9ca3af;
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                padding: 16px 20px;
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .navbar ul {
+                gap: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            #home {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <h1>Manivass</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <div id="home">
+        <div>
+            <h2>Hi, I'm Manivass</h2>
+            <p>Aspiring Front End Developer | Problem Solver</p>
+        </div>
+    </div>
+
+    <div id="about" class="section">
+        <h2>About Me</h2>
+        <p class="about.text">
+            Hello! I'm <b>Manivass V</b>, a passionate <b>Front End Developer</b>.
+            I enjoy building modern and user-friendly web applications using HTML,
+            and CSS.  
+            When I’m not coding, I enjoy listening to music 🎧 anad watching movies 🎬.
+        </p>
+    </div>
+
+    <div id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>QR Generator</h3>
+                <p>Create QR codes for text, URLs and contact info.</p>
+                <a href="#">View Project →</a>
+            </div>
+            <div class="project-card">
+                <h3>Speaking Calculator</h3>
+                <p>Voice-enabled calculator with speech recognition.</p>
+                <a href="#">View Project →</a>
+            </div>
+            <div class="project-card">
+                <h3>Weather Dashboard</h3>
+                <p>Live weather app using real-time API data.</p>
+                <a href="#">View Project →</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="skills" class="section skills">
+        <h2>Skills Known</h2>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <h2 style="margin-top:40px;">Building Expertise In</h2>
+        <span>C</span>
+        <span>Python</span>
+        <span>SQL</span>
+    </div>
+
+    <div id="contact" class="section">
+        <h2>Get in Touch</h2>
+        <p>Let’s connect and collaborate on exciting projects!</p>
+        <div class="social-links">
+            <a href="mailto:ethikhasans@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://www.linkedin.com" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/ethikhasan_s/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://github.com/Ethikhasan" target="_blank"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Manivass. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
